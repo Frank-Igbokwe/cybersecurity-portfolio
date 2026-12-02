@@ -21,7 +21,7 @@ Competing in Capture The Flag (CTF) exercises—including the National Cyber Lea
 
 ## Featured Systems & Research
 
-- **`Honeypot-Omaha` Enterprise Threat Intelligence & MSSP Platform:** Multi-tenant detection and response pipeline ingesting AWS EC2 DShield and Cowrie SSH/Telnet telemetry into PostgreSQL / SQLite WAL, featuring a four-display PyQt6 command dashboard, FastAPI portal, Scikit-Learn Isolation Forest UEBA anomaly detection, PCAP reconstruction, and SOAR / STIX 2.1 / SIEM CEF exports.
+- **`Honeypot-Omaha`:** Threat intelligence, correlation, and detection/response pipeline ingesting AWS EC2 DShield and Cowrie SSH/Telnet telemetry into PostgreSQL / SQLite WAL, featuring a four-display PyQt6 command dashboard, FastAPI portal, scikit-learn Isolation Forest anomaly detection, PCAP reconstruction, and SOAR / STIX 2.1 / SIEM CEF exports.
 - **[`honeypot-omaha-batch` (`batch.py`)](https://github.com/Frank-Igbokwe/honeypot-omaha-batch):** Source-available (BSL-1.1) automated log parsing and multi-source OSINT enrichment pipeline (`ip-api.com`, `cve.org`, VirusTotal, Shodan).
 - **RIPLE Incident Lifecycle Taxonomy:** Structured post-compromise methodology (*Reconnaissance, Initial exploitation, Persistence-Privilege escalation, Lateral movement, Exfiltration of data*) bridging SOC triage and CISO risk reporting.
 - **[SANS ISC Guest Diary #33306](https://isc.sans.edu/diary/33306):** Co-authored with Dr. Johannes Ullrich on empirical honeypot attack patterns and automated telemetry triage.
