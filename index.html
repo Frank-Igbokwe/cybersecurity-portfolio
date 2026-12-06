@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -1438,6 +1437,11 @@
       font-size: 0.88rem;
     }
 
+    /* Hide the paper resume during normal browser viewing */
+    .paper-resume-print {
+      display: none;
+    }
+
     /* ==========================================================================
        RESPONSIVE BREAKPOINTS
        ========================================================================== */
@@ -1560,6 +1564,35 @@
         background: #ffffff !important;
         border-color: #d1d5db !important;
       }
+
+      .paper-resume-print {
+        display: block !important;
+        page-break-before: always;
+        break-before: page;
+        padding: 1.5rem 0 !important;
+        color: #111827 !important;
+        background: #ffffff !important;
+      }
+
+      .paper-resume-print h2 {
+        font-size: 1.5rem;
+        margin-bottom: 0.25rem;
+        color: #0f172a !important;
+      }
+
+      .paper-resume-print h3 {
+        font-size: 1.05rem;
+        margin: 1rem 0 0.35rem;
+        color: #0f172a !important;
+        border-bottom: 1px solid #d1d5db;
+        padding-bottom: 0.2rem;
+      }
+
+      .paper-resume-print p {
+        font-size: 0.92rem;
+        line-height: 1.55;
+        color: #1f2937 !important;
+      }
     }
   </style>
 </head>
@@ -1621,15 +1654,11 @@
           <button type="button" class="filter-btn" data-role-view="healthcare">Healthcare Security</button>
           <button type="button" class="filter-btn" data-role-view="cloud">Cloud Pentesting &amp; Offense</button>
           <button type="button" class="filter-btn" data-role-view="soc">SOC / Threat Intelligence</button>
-          
+
           <button type="button" class="btn btn-ghost" id="printResumeBtn" style="margin-left: auto; padding: 0.48rem 0.9rem; font-size: 0.82rem;">
-            Print / Save interactive Resume PDF
+            Print / Save Interactive &amp; Paper Resume PDF
           </button>
-          
-          <button type="button" class="btn btn-ghost" id="printResumeBtn" style="margin-left: auto; padding: 0.48rem 0.9rem; font-size: 0.82rem;">
-             Print Paper Resume PDF
-          </button>
-          </div>
+        </div>
 
         <div id="roleFocusBanner" class="role-focus-banner" role="status" aria-live="polite" hidden>
           <span id="roleFocusBadge" class="role-focus-badge mono">FOCUS</span>
@@ -2102,7 +2131,6 @@
         </div>
 
         <!-- Academic & Service Pedigree -->
-        
         <div class="pedigree-grid">
           <div class="pedigree-card">
             <div class="pedigree-icon" aria-hidden="true">
@@ -2160,8 +2188,7 @@
               <h3 class="pedigree-title">U.S. Army &amp; U.S. Air Force Veteran</h3>
               <p class="pedigree-sub">Honorably served during Operation Noble Eagle, bringing mission-critical discipline and operational readiness to cyber defense.</p>
               <div class="pedigree-actions">
-
-              <a
+                <a
                   href="./credentials/Gov_Pataki_clean.pdf"
                   data-pdf-src="./credentials/Gov_Pataki_clean.pdf"
                   data-pdf-title="U.S. Army &amp; U.S. Air Force Veteran — Service Verification (Redacted)"
@@ -2169,7 +2196,7 @@
                 >
                   Preview Award 1 &rarr;
                 </a>
-                
+
                 <a
                   href="./credentials/Noble_Eagle_clean.pdf"
                   data-pdf-src="./credentials/Noble_Eagle_clean.pdf"
@@ -2254,7 +2281,7 @@
                 <span>SANS ISC Diary #33306</span>
               </a>
 
-              <a href=https://www.youtube.com/watch?v=7N_6rFEQu6Qtarget="_blank" rel="noopener noreferrer" class="social-tile wide">
+              <a href="https://www.youtube.com/watch?v=7N_6rFEQu6Q" target="_blank" rel="noopener noreferrer" class="social-tile wide">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: var(--accent-red); flex-shrink: 0;"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                 <span>YouTube Demos &amp; GUI Walkthroughs</span>
               </a>
@@ -2271,6 +2298,36 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PRINT-ONLY PAPER RESUME SECTION
+         ====================================================================== -->
+    <section id="paper-resume" class="paper-resume-print" aria-label="Paper Resume">
+      <div class="container">
+        <h2>Frank N. Igbokwe</h2>
+        <p>Troy / Capital Region, NY &bull; GitHub: Frank-Igbokwe &bull; LinkedIn: linkedin.com/in/frankigbokwe</p>
+
+        <h3>Summary</h3>
+        <p>
+          Applied cybersecurity practitioner, SANS B.S. in Applied Cybersecurity candidate, SANS Internet Storm Center
+          Intern &amp; Guest Diary #33306 co-author, U.S. Army &amp; Air Force veteran (Operation Noble Eagle), and
+          18+ year Licensed Practical Nurse.
+        </p>
+
+        <h3>Certifications &amp; Education</h3>
+        <p>
+          <strong>GIAC Certifications:</strong> GCPN, GCIA, GCIH, GPYC, GSEC, GISF, GFACT.<br />
+          <strong>Education:</strong> B.S. in Applied Cybersecurity (in progress, SANS Technology Institute); A.O.S. in Information Technology (Mildred Elley College, NY).
+        </p>
+
+        <h3>Experience &amp; Security Projects</h3>
+        <p>
+          <strong>SANS Internet Storm Center (ISC) Intern &amp; Co-Author:</strong> Operated honeypot sensor telemetry and co-authored ISC Guest Diary #33306.<br />
+          <strong>Project Honeypot-Omaha &amp; batch.py:</strong> Built threat telemetry ingestion, enrichment, and analysis workflows.<br />
+          <strong>U.S. Military Service &amp; Clinical Healthcare (LPN):</strong> Served in the U.S. Army and U.S. Air Force (Operation Noble Eagle) and practiced 18+ years as a Licensed Practical Nurse.
+        </p>
       </div>
     </section>
   </main>
