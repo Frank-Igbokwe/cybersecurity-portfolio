@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Frank N. Igbokwe — Applied Cybersecurity Engineer, Cloud Penetration Tester, Threat Intelligence , SANS ISC Intern & Co-Author, and U.S. Military Veteran." />
+  <meta name="description" content="Frank N. Igbokwe — Applied Cybersecurity Engineer, Cloud Penetration Tester, Threat Intelligence, SANS ISC Intern & Co-Author, and U.S. Military Veteran." />
   <title>Frank N. Igbokwe | Applied Cybersecurity &amp; Threat Intelligence</title>
 
   <!-- Canonical URL -->
@@ -14,14 +14,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Frank N. Igbokwe | Applied Cybersecurity" />
   <meta property="og:title" content="Frank N. Igbokwe — Applied Cybersecurity & Threat Intelligence" />
-  <meta property="og:description" content="7x GIAC Certified (GCPN, GCIA, GCIH, GPYC, GSEC, GISF, GFACT), SANS ISC Guest Diary #33306 Co-Author, Project Honeypot-Omaha  and U.S. Army & Air Force Veteran." />
+  <meta property="og:description" content="7x GIAC Certified (GCPN, GCIA, GCIH, GPYC, GSEC, GISF, GFACT), SANS ISC Guest Diary #33306 Co-Author, Project Honeypot-Omaha, and U.S. Army & Air Force Veteran." />
   <meta property="og:url" content="https://frank-igbokwe.github.io/cybersecurity-portfolio/" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Twitter / X Card Tags -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Frank N. Igbokwe — Applied Cybersecurity & Threat Intelligence" />
-  <meta name="twitter:description" content="7x GIAC Certified, SANS ISC Guest Diary #33306 Co-Author, Project Honeypot-Omaha , and U.S. Military Veteran." />
+  <meta name="twitter:description" content="7x GIAC Certified, SANS ISC Guest Diary #33306 Co-Author, Project Honeypot-Omaha, and U.S. Military Veteran." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -213,7 +213,7 @@
     }
 
     /* ==========================================================================
-       HERO SECTION
+       HERO SECTION & OSINT-SAFE HEADER BLOCK
        ========================================================================== */
     .hero {
       padding: 4.5rem 0 3.25rem;
@@ -315,6 +315,10 @@
       align-items: center;
     }
 
+    .portfolio-header {
+      margin-bottom: 0.5rem;
+    }
+
     .hero-title {
       position: relative;
       display: inline-block;
@@ -383,8 +387,41 @@
       font-size: clamp(1.05rem, 2.1vw, 1.25rem);
       font-weight: 600;
       color: var(--accent-cyan);
-      margin-bottom: 1.25rem;
+      margin-bottom: 0.45rem;
       line-height: 1.45;
+    }
+
+    .location-line {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.85rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem 0.65rem;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--accent-cyan);
+      margin-bottom: 0.7rem;
+    }
+
+    .contact-links a:hover {
+      text-decoration: underline;
+      color: #7dd3fc;
+    }
+
+    .contact-links span {
+      color: var(--text-muted);
+    }
+
+    .resume-note {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.15rem;
     }
 
     .hero-bio {
@@ -1428,7 +1465,7 @@
     }
 
     /* ==========================================================================
-       FOOTER
+       FOOTER & PRINT-ONLY FOOTER
        ========================================================================== */
     .footer {
       border-top: 1px solid var(--border-subtle);
@@ -1436,6 +1473,10 @@
       text-align: center;
       color: var(--text-muted);
       font-size: 0.88rem;
+    }
+
+    .print-only-footer {
+      display: none;
     }
 
     /* Hide the paper resume during normal browser viewing */
@@ -1512,8 +1553,19 @@
       .modal-backdrop,
       .pdf-modal,
       .toast,
+      .no-print,
       #openArchModalBtn {
         display: none !important;
+      }
+
+      .print-only-footer {
+        display: block !important;
+        margin-top: 1.5rem;
+        padding-top: 0.75rem;
+        border-top: 1px solid #cbd5e1;
+        font-size: 0.85rem;
+        color: #475569;
+        text-align: center;
       }
 
       body,
@@ -1679,8 +1731,27 @@
 
         <div class="hero-grid">
           <div>
-            <h1 class="hero-title">Frank N. Igbokwe</h1>
-            <p class="hero-subtitle">Applied Cybersecurity Engineering &bull; Cloud Penetration Tester &bull; Threat Intelligence</p>
+            <!-- OSINT-Safe Portfolio Header -->
+            <header class="portfolio-header">
+              <h1 class="hero-title">Frank N. Igbokwe</h1>
+              <p class="hero-subtitle">Applied Cybersecurity &amp; Threat Intelligence Analyst</p>
+              <p class="location-line">Capital Region, NY &bull; U.S. Army &amp; Air Force Veteran</p>
+
+              <nav class="contact-links" aria-label="Verified Profiles">
+                <a href="https://www.linkedin.com/in/frankigbokwe/" target="_blank" rel="noopener noreferrer">LinkedIn (Direct Contact)</a>
+                <span>|</span>
+                <a href="https://github.com/Frank-Igbokwe" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <span>|</span>
+                <a href="https://isc.sans.edu/diary/33306" target="_blank" rel="noopener noreferrer">SANS ISC Diary #33306</a>
+                <span>|</span>
+                <a href="#credentials">GIAC Certifications (7x)</a>
+              </nav>
+
+              <p class="resume-note no-print">
+                <em>Full PDF resume with direct contact details available upon request via LinkedIn.</em>
+              </p>
+            </header>
+
             <p class="hero-bio">
               U.S. Army &amp; Air Force Veteran (Operation Noble Eagle) and 18+ year healthcare clinical professional transitioning deep operational discipline into offensive and defensive cybersecurity. B.S. in Applied Cybersecurity candidate at the SANS Technology Institute, SANS Internet Storm Center (ISC) Intern &amp; Co-Author, and builder of the <code>Project Honeypot-Omaha</code> enterprise threat intelligence platform.
             </p>
@@ -1707,13 +1778,13 @@
               <div class="terminal-dots" aria-hidden="true">
                 <span></span><span></span><span></span>
               </div>
-              <span class="terminal-title">operator_profile.json &mdash; Albany, NY</span>
+              <span class="terminal-title">operator_profile.json &mdash; Capital Region, NY</span>
             </div>
             <div class="terminal-body">
               <div><span class="t-prompt">$</span> <span class="t-cmd">cat /etc/secops/operator.conf</span></div>
               <div style="margin-top: 0.6rem;">
                 <div><span class="t-key">HANDLE:</span> <span class="t-val">"Frank-Igbokwe"</span></div>
-                <div><span class="t-key">REGION:</span> <span class="t-val">"Capital Region NY"</span></div>
+                <div><span class="t-key">REGION:</span> <span class="t-val">"Capital Region, NY"</span></div>
                 <div><span class="t-key">GIAC_CERTS:</span> <span class="t-val">["GCPN","GCIA","GCIH","GPYC","GSEC","GISF","GFACT"]</span></div>
                 <div><span class="t-key">TELEMETRY_STACK:</span> <span class="t-val">"AWS EC2 &bull; DShield &bull; Cowrie &bull; STIX 2.1"</span></div>
                 <div><span class="t-key">TAXONOMY:</span> <span class="t-val">"RIPLE Incident Lifecycle"</span></div>
@@ -2263,7 +2334,7 @@
               <div class="section-kicker">// 04. COLLABORATE &amp; SPONSOR</div>
               <h2 class="section-title" style="margin-bottom: 0.85rem;">Engage &amp; Connect</h2>
               <p class="section-desc">
-                Open to connecting with Healthcare CISOs, federal/SDVOSB partners, threat intelligence teams, and security engineering leaders in the Albany Capital Region and nationwide.
+                Open to connecting with Healthcare CISOs, federal/SDVOSB partners, threat intelligence teams, and security engineering leaders in the Capital Region, NY and nationwide. Full PDF resume with direct contact details available upon request via LinkedIn.
               </p>
 
               <!-- One-click copy widgets for GitHub & LinkedIn -->
@@ -2319,14 +2390,14 @@
     <section id="paper-resume" class="paper-resume-print" aria-label="Paper Resume">
       <div class="container">
         <h2>Frank N. Igbokwe, GCPN, GCIA, GCIH, GPYC</h2>
-        <p>Capital Region NY &bull; linkedin.com/in/frankigbokwe &bull; frank-igbokwe.github.io/cybersecurity-portfolio/ &bull; GitHub: Frank-Igbokwe</p>
+        <p>Capital Region, NY &bull; linkedin.com/in/frankigbokwe &bull; frank-igbokwe.github.io/cybersecurity-portfolio/ &bull; GitHub: Frank-Igbokwe</p>
 
         <h3>Professional Summary</h3>
         <p>
           Cybersecurity Analyst, Cloud Penetration Tester, and U.S. Military Veteran (U.S. Army &amp; U.S. Air Force)
           with 7 SANS GIAC certifications, an Associate of Occupational Studies in Information Technology, and 18
           plus years of clinical healthcare leadership as a Licensed Practical Nurse (LPN). Pursuing a Bachelor of
-          Science in Applied Cybersecurity (BACS) at the SANS Technology Institute (GPA: 3.38). Co-authored SANS
+          Science in Applied Cybersecurity (BACS) at the SANS Technology Institute. Co-authored SANS
           Internet Storm Center Guest Diary #33306, engineered automated Python threat-intelligence pipelines
           processing 6,000+ daily Security Information and Event Management (SIEM) events, and reduced
           network vulnerability windows while safeguarding electronic Protected Health Information (ePHI) across
@@ -2345,7 +2416,7 @@
         <h3>Education &amp; Certifications</h3>
         <h4>Higher Education</h4>
         <ul>
-          <li><strong>Bachelor of Science in Applied Cybersecurity (BACS)</strong> &mdash; SANS Technology Institute, N. Bethesda, MD | GPA: 3.38 | Sep 2024 &ndash; Expected Jan 2027. Relevant Coursework: Digital Forensics and Incident Response (DFIR), Cloud Security &amp; Penetration Testing (AWS/Azure), Security Orchestration, Automation, and Response (SOAR), Malware Analysis, Strategic Communication.</li>
+          <li><strong>Bachelor of Science in Applied Cybersecurity (BACS)</strong> &mdash; SANS Technology Institute, N. Bethesda, MD | Sep 2024 &ndash; Expected Jan 2027. Relevant Coursework: Digital Forensics and Incident Response (DFIR), Cloud Security &amp; Penetration Testing (AWS/Azure), Security Orchestration, Automation, and Response (SOAR), Malware Analysis, Strategic Communication.</li>
           <li><strong>Associate of Occupational Studies in Information Technology (A.O.S.)</strong> &mdash; Mildred Elley, Albany, NY | Jan 2022 &ndash; Apr 2023. Relevant Coursework: Computer Networking, Relational Databases, Linux &amp; Windows Server Administration, Full-Stack JavaScript/Node.js Development.</li>
         </ul>
 
@@ -2395,6 +2466,11 @@
           <li><strong>NSA Codebreaker Challenge (Nov 2026):</strong> Conducted deep forensic analysis on memory dumps and syslog archives to extract obfuscated payloads and map malicious system calls.</li>
           <li><strong>SIEM &amp; Cloud Security Architecture Lab (SANS.edu):</strong> Engineered automated SIEM log aggregation pipelines handling 6,000+ daily events and built segmented AWS EC2 VPC environments to execute penetration testing and access control validation.</li>
         </ul>
+
+        <!-- Print-Only Footer -->
+        <footer class="print-only-footer">
+          Full PDF resume and direct contact details available upon request via LinkedIn: linkedin.com/in/frankigbokwe
+        </footer>
       </div>
     </section>
   </main>
@@ -2404,7 +2480,7 @@
        ======================================================================== -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 Frank N. Igbokwe &bull; NY &bull; Hosted on GitHub Pages</p>
+      <p>&copy; 2026 Frank N. Igbokwe &bull; Capital Region, NY &bull; Hosted on GitHub Pages</p>
       <p style="margin-top: 0.45rem; font-size: 0.78rem;">
         NSA Codebreaker Challenge referenced as a public educational exercise hosted by the National Security Agency; participation does not imply endorsement or affiliation.
       </p>
